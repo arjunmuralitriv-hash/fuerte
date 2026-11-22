@@ -102,7 +102,8 @@ export default async function HomePage({ params }: Params) {
           const n = i + 1;
           const proof = n === 5 ? stats : [];
           return (
-            <section key={n} id={`beat-${n}`} data-beat={n} aria-labelledby={`beat-${n}-title`} className="min-h-[140dvh] scroll-mt-16">
+            // A link to a beat (the hero's scroll cue) lands a little into its hold, so its card comes in with it (as the page keys do, smooth-scroll.tsx).
+            <section key={n} id={`beat-${n}`} data-beat={n} aria-labelledby={`beat-${n}-title`} className="min-h-[140dvh] -scroll-mt-6">
               {/* Phones: compact card in the bottom third so the scene keeps the top of the screen. A card taller than the screen grows the section and scrolls through instead of being cut off. */}
               <div className="container-page sticky top-0 flex min-h-dvh items-end pt-16 pb-[calc(5rem+env(safe-area-inset-bottom))] md:items-center md:py-16">
                 <Reveal beat={n} className="w-full max-w-xl">
