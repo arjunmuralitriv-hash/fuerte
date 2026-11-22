@@ -57,12 +57,18 @@ const FOLLOW = 0.4; // Easing when the page scroll is already smoothed (componen
 const easeFor = (rate: number, ms: number) => 1 - (1 - rate) ** (ms / (1000 / 60));
 const SETTLE_MS = 200; // Scroll stillness before the page counts as resting.
 const AT_POINT = 2; // Distance from a loop point, in frames, that counts as resting on it (its idle loop plays).
-// A page resting this close short of the next loop point eases onto it: a little over one arrow step, so Page Down
-// (90% of the screen, a beat being one screen) also lands on the next beat.
+// A page resting this close short of the next loop point eases onto it: a little over one arrow step. (Page keys step
+// from beat to beat themselves, components/motion/smooth-scroll.tsx.)
 const MAGNET_PX = 120;
 const glideMs = (px: number) => Math.min(300, 160 + px * 1.2); // that ease, by distance: under 0.3 s
 const CARD_SCROLL_PX = 8; // Scroll into a beat's hold that brings its card in (the next scroll after reaching it).
+const CARD_REST_MS = 800; // Stillness on a beat after which its card comes in by itself: the scene lands first, then its copy.
 const FPS = 30; // Frame rate of the cut videos (scripts/encode_film_video.py).
+// A streaming video on a slow connection: the stills take over once the page is BEHIND frames ahead of what has
+// arrived (a second of film: beyond that it would show the wrong scene), and the video takes over again once it has
+// arrived AHEAD frames past the page. The gap between the two keeps it from switching back and forth.
+const BEHIND = 30;
+const AHEAD = 15;
 
 /** The cut for this screen and page direction (client only). */
 function pick(formats: FilmFormats): FilmFormat {
@@ -94,11 +100,12 @@ function debugFilm(report: FilmDebug) {
  * Pre-rendered film scrubbed by scroll (docs/film-plan.md), fixed behind the page and driven by the data-beat
  * contract: the film sits on manifest.beats[N] when section N is centred. Between frames it blends the two nearest,
  * so transitions glide. When the cut has a video, it is scrubbed instead (?film=frames keeps the frames, to compare):
- * Chromium and Firefox play it while it downloads, from the opening frames on, and hold the newest frame that has
- * arrived if the scroll runs ahead; WebKit (iOS stalls on seeks into a partly loaded video) waits for the whole file.
+ * Chromium and Firefox play it while it downloads, from the opening frames on; if the scroll runs more than a second
+ * of film ahead of what has arrived, the stills (every beat and rest point, loaded first) dissolve in its place until
+ * it catches up; WebKit (iOS stalls on seeks into a partly loaded video) waits for the whole file.
  * Until the video can show the current position, the canvas shows the beat stills. The film always shows the scroll
  * position. Each beat section is taller than the screen and pins its card: through that hold the film stays on the
- * beat, the next scroll after reaching it brings the card in, and then the film moves on. The page stays where the
+ * beat, the next scroll after reaching it (or a moment's rest on it) brings the card in, and then the film moves on. The page stays where the
  * visitor leaves it (as on pear.no): only a page resting just short of the next beat or rest point eases the last bit
  * onto it (components/motion/smooth-scroll.tsx). Resting on a point, its idle loop (same first frame, effects running)
  * fades in over the film and plays until the film moves on. Loops download one at a time, the one for where the visitor
@@ -153,7 +160,8 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
     };
     let playing = ""; // the video chosen for this device
     const abort = new AbortController();
-    let ready = false; // the film video is on screen and scrubbed instead of the canvas
+    let ready = false; // the film video can be scrubbed instead of the canvas
+    let onVideo = true; // once ready: the video is showing (false while the page is ahead of what has arrived)
     let seekFrame = -1; // frame the film video was last asked to show
     // WebKit gets the whole file first; elsewhere the video streams and is used as far as it has arrived.
     const whole = /AppleWebKit/.test(navigator.userAgent) && !/Chrome\/|Chromium\/|Edg\/|Android/.test(navigator.userAgent);
@@ -166,6 +174,7 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
     let current = -1;
     let drawn = -1;
     let settle = 0;
+    let cardRest = 0;
     let looping = ""; // id of the loop showing (or loading): "3" for beat 3, "m2" for rest point 2, "" for none
     let dir = 1; // direction the page last moved: 1 down, -1 up
     let lastY = scrollY;
@@ -175,8 +184,9 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
     // Load frames with a small concurrency limit, decoding each before it can be drawn (no decode jank on scrub).
     const beats = format.beats ?? manifest.beats; // a cut may carry its own beat positions
     // While WebKit downloads the whole video, every 8th frame loads too (blended in between), so the film moves from the
-    // start instead of jumping between beat stills; they stop loading once the video is on screen.
-    const queue = stills ? [...beats] : scrub ? (whole ? loadOrder(format.count, beats, [16, 8]) : [...beats]) : loadOrder(format.count, beats);
+    // start instead of jumping between beat stills; they stop loading once the video is on screen. A streaming video gets
+    // the rest-point stills as well as the beats: they stand in wherever the page is ahead of what has arrived.
+    const queue = stills ? [...beats] : scrub ? (whole ? loadOrder(format.count, beats, [16, 8]) : [...beats, ...(format.rests ?? [])]) : loadOrder(format.count, beats);
     const fetchFrame = (i: number) => {
       const img = new Image();
       img.src = frameUrl(format, i);
@@ -197,7 +207,11 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
     };
     // The opening frame (already preloaded) loads now; the rest wait until the page has loaded and the main thread is
     // idle, so the film never competes with the page's own resources.
-    const startRest = () => {
+    const startRest = async () => {
+      // Every beat's still first, one at a time in story order and ahead of the video: on a slow connection the video
+      // takes many seconds, and a visitor who scrolls meanwhile finds each beat's own scene behind its card.
+      for (const i of queue.splice(0, beats.length - 1)) await fetchFrame(i);
+      if (disposed) return;
       if (scrub)
         void bestVideo().then((url) => {
           if (disposed) return;
@@ -245,7 +259,7 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
         .then((blob) => (film.src = URL.createObjectURL(blob)))
         .catch(loadFrames);
     };
-    const whenIdle = () => ("requestIdleCallback" in window ? requestIdleCallback(startRest, { timeout: 2000 }) : setTimeout(startRest, 200));
+    const whenIdle = () => ("requestIdleCallback" in window ? requestIdleCallback(() => void startRest(), { timeout: 2000 }) : setTimeout(() => void startRest(), 200));
     void fetchFrame(queue.shift()!);
     if (document.readyState === "complete") whenIdle();
     else addEventListener("load", whenIdle, { once: true });
@@ -351,9 +365,9 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
     film.onseeked = () => {
       if (disposed) return;
       if (!ready && loops) fetchAround(current); // the film is on screen: its nearest loops may download now
-      if (!ready) queue.length = 0; // the video shows every frame now: the in-between stills are no longer needed
+      if (!ready && whole) queue.length = 0; // the whole video shows every frame now: the in-between stills are no longer needed
       ready = true;
-      film.dataset.shown = "true";
+      if (onVideo) film.dataset.shown = "true";
       filmShown();
       seek(drawn);
     };
@@ -403,6 +417,9 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
     const nearestPoint = (frame: number) => points.reduce((a, b) => (Math.abs(b[0] - frame) < Math.abs(a[0] - frame) ? b : a));
     // The loop at this point and the ones either side of it: wherever the visitor stops next is most likely one of them.
     const fetchAround = (frame: number) => {
+      // Not while the film video is still arriving: on a slow connection it needs the line more than loops for places
+      // the visitor may never stop (the loop for where they do stop still downloads at once, showLoop).
+      if (scrub && lastArrived() < format.count - 2) return;
       const i = points.indexOf(nearestPoint(frame));
       for (const p of [points[i], points[i + 1], points[i - 1]]) if (p) void fetchLoop(p[1]).catch(() => {});
     };
@@ -448,7 +465,8 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
     };
     video.ontransitionend = () => {
       if (video.dataset.shown !== "true") return video.pause();
-      // A loop is fully in: the loops ahead download while the visitor looks at it.
+      // A loop is fully in: the loops ahead download while the visitor looks at it (once the film video has arrived).
+      if (scrub && lastArrived() < format.count - 2) return;
       const i = points.findIndex((p) => p[1] === looping);
       for (const p of [points[i + 1], points[i + 2]]) if (p) void fetchLoop(p[1]).catch(() => {});
     };
@@ -464,7 +482,21 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
       current = current < 0 || stills ? target : current + (target - current) * k;
       // The video takes over once it can show the current position; until then the canvas keeps the stills.
       if (!ready && filmLoaded && !film.seeking && seekFrame < 0 && lastArrived() >= Math.round(current)) seek(current);
-      if (Math.abs(current - drawn) > 0.004 || drawn < 0 || (ready && seekFrame < Math.round(current))) (ready ? seek : draw)(current);
+      // The video shows the film as far as it has arrived, and trails the page at its newest frame while that is within
+      // BEHIND frames. Further ahead than that (a slow connection), the stills dissolve from point to point on the
+      // canvas instead of the video holding an earlier scene behind the next card; the video takes over again once it
+      // has arrived AHEAD frames past the page.
+      if (ready) {
+        const arrived = lastArrived();
+        const at = Math.round(current);
+        if (onVideo ? at > arrived + BEHIND : arrived >= Math.min(at + AHEAD, format.count - 1)) {
+          onVideo = !onVideo;
+          drawn = -1;
+          if (!onVideo) film.dataset.shown = "false";
+          else seekFrame = -1; // seek again even to the frame it last showed: its "seeked" brings the video back
+        }
+      }
+      if (Math.abs(current - drawn) > 0.004 || drawn < 0 || (ready && onVideo && seekFrame < Math.round(current))) (ready && onVideo ? seek : draw)(current);
       // The scroll after reaching beat N (into its hold) brings its card in; a card once in stays.
       const h = holds();
       for (let i = 1; i < h.length; i++) {
@@ -502,12 +534,23 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
       if (root.dataset.smoothScroll) window.dispatchEvent(new CustomEvent("fuerte:glide-to", { detail: { top: glideTo, ms } }));
       else scrollTo({ top: glideTo, behavior: "smooth" });
     };
+    // The page has rested on a beat whose card is not in yet (the magnet eased it there, or the visitor stopped just on
+    // it, before the scroll that brings the card): the card comes in by itself, so a beat never stays without its copy.
+    const restCard = () => {
+      const at = frameFor(beatValue());
+      const i = beats.findIndex((f) => Math.abs(f - at) <= AT_POINT);
+      if (i < 1 || carded[i]) return;
+      carded[i] = true;
+      cardFor(i);
+    };
     const onScroll = () => {
       schedule();
       if (scrollY !== lastY) {
         dir = scrollY > lastY ? 1 : -1;
         lastY = scrollY;
       }
+      clearTimeout(cardRest);
+      cardRest = window.setTimeout(restCard, CARD_REST_MS);
       if (!loops) return;
       // Scrolling within a beat's hold keeps the film on the beat, so its loop plays on while the card comes in.
       if (looping !== beatLoop()) hideLoop();
@@ -530,6 +573,7 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
         framesQueued: queue.length,
         filmLoaded,
         videoReady: ready,
+        showing: ready && onVideo ? "video" : "stills",
         drawn: Math.round(drawn),
         current: Math.round(current),
         looping: looping || "-",
@@ -544,6 +588,7 @@ export function ScrollFilm({ manifest, className }: { manifest: FilmManifest; cl
       disposed = true;
       cancelAnimationFrame(raf);
       clearTimeout(settle);
+      clearTimeout(cardRest);
       hideLoop();
       abort.abort();
       delete root.dataset.filmCards;

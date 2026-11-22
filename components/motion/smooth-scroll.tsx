@@ -25,6 +25,19 @@ function scrollsInside(target: EventTarget | null) {
   return false;
 }
 
+const BEAT_INSET = 24; // How far into a beat's hold a page key lands: past the scroll that brings its card in (scroll-film.tsx).
+const BEAT_MS = 1200; // Longest glide from one beat to the next.
+
+/** Where a page key from `from` lands while the film is on screen: the next beat that way (the top of the page before
+ * the first). Undefined once the page is past the film, or when a page down would leave it: plain paging from there. */
+function beatStop(from: number, dir: number) {
+  const stops = [...document.querySelectorAll<HTMLElement>("[data-beat]")]
+    .filter((s) => s.offsetHeight > innerHeight) // the beats that hold (the hero does not)
+    .map((s) => Math.round(s.getBoundingClientRect().top + scrollY) + BEAT_INSET);
+  if (!stops.length || from > stops[stops.length - 1] + innerHeight) return undefined;
+  return dir > 0 ? stops.find((s) => s > from + 1) : (stops.findLast((s) => s < from - 1) ?? 0);
+}
+
 /** Keys that type, pick or move within a control keep their own meaning. */
 const OWN_KEYS = "input, textarea, select, [contenteditable], [role=listbox], [role=menu], [role=menubar], [role=slider], [role=tablist], [role=radiogroup]";
 
@@ -32,7 +45,8 @@ const OWN_KEYS = "input, textarea, select, [contenteditable], [role=listbox], [r
  * Smoothed wheel and keyboard scrolling for the home page, so the copy and the film move as one glide instead of the
  * copy jumping a wheel step or arrow press at a time (MASTER.md → Motion). Fine pointers only: touch, reduced motion,
  * zoom (ctrl + wheel), open dialogs and scrollable panels keep native scrolling, and any scroll the page did not make
- * itself (scrollbar, anchor links) is followed. Sets <html data-smooth-scroll> so the film follows the page closely, and
+ * itself (scrollbar, anchor links) is followed. Page Up/Down and Space step through the film beat by beat. Sets
+ * <html data-smooth-scroll> so the film follows the page closely, and
  * takes "fuerte:glide-to" (detail: { top, ms }) from the film to glide the page to a loop point (scroll-film.tsx).
  */
 export function SmoothScroll() {
@@ -96,10 +110,14 @@ export function SmoothScroll() {
       if (dy === undefined) return;
       e.preventDefault();
       if (Math.abs(dy) <= LINE) return moveBy(dy);
+      // Through the film, a page key is a step to the next beat (or back to the one before), landing far enough into
+      // its hold for its card to come in: a page of 90% of the screen would stop between beats, where there is no copy.
+      const beat = Math.abs(dy) === page ? beatStop(target, Math.sign(dy)) : undefined;
       // A page or more glides on a timed ease instead: the lerp would start it with a jump (pear.no's first frame of a
-      // Page Down moves about 190 px).
-      target = Math.min(Math.max(target + dy, 0), max());
-      glide = { from: current, t: 0, ms: Math.min(800, 250 + Math.abs(target - current) * 0.5) };
+      // Page Down moves about 190 px). A beat step takes longer, so the film is watched rather than skipped through.
+      target = Math.min(Math.max(beat ?? target + dy, 0), max());
+      const far = Math.abs(target - current);
+      glide = { from: current, t: 0, ms: beat === undefined ? Math.min(800, 250 + far * 0.5) : Math.min(BEAT_MS, 250 + far * 0.75) };
       start();
     };
     const onGlide = (e: Event) => {
