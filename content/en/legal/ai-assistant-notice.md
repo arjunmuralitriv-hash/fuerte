@@ -35,7 +35,7 @@ The assistant is an automated system, not a person. It uses a large language mod
 
 ## Talk to a person at any time
 
-Type "human" or "agent", or press **Talk to a person**. During office hours we will connect you. Outside office hours, we'll create a request and call you back. You can also call +974 7125 8588.
+Type "human" or "agent", or press **Talk to a person**. During office hours we will connect you. Outside office hours, we'll create a request and call you back. You can also call +974 3036 5599.
 
 ## What happens to your messages
 
@@ -65,4 +65,4 @@ You can ask for a copy of your conversations or ask us to delete them, as descri
 
 ## Contact
 
-contact@fuertetechnologies.com · +974 7125 8588
+contact@fuertetechnologies.com · +974 3036 5599

@@ -1,22 +1,33 @@
 ---
-title: "العملاء وشركاء التقنية"
-metaTitle: "العملاء وشركاء التقنية | فورت"
-metaDescription: "الجهات التي تعمل مع فورت في قطر، والشركات التقنية التي نصمم أنظمتها وننفذها ونتولى صيانتها."
+title: "عملاؤنا والعلامات التجارية التي نركّبها"
+metaTitle: "العملاء والعلامات التجارية التي نركّبها | فورت"
+metaDescription: "الجهات التي نفّذت لها فورت أعمالًا في قطر، والعلامات التقنية التي نوردها ونركّبها ونتولى صيانتها."
 slug: "/clients-partners"
-primaryKeyword: "عملاء فورت وشركاؤها"
-unlisted: true
+primaryKeyword: "عملاء فورت"
 ---
 
-<!-- Unlisted (noindex, out of the sitemap and llms.txt) until client logos with written permission and partner logos are supplied: remove `unlisted: true` then, and add the page to the navigation. Show only partner levels Fuerte actually holds. -->
+<!-- Client names shown with written permission (client checklist, 14 Dec 2026); add their logos when supplied. Brands are listed as brands we supply and install, never as partners: Fuerte holds no partner status. -->
 
-# العملاء وشركاء التقنية
+# العملاء والعلامات التجارية
 
-الجهات التي نعمل معها في قطر، والشركات التقنية التي نصمم أنظمتها وننفذها ونتولى صيانتها.
+الجهات التي نفّذنا لها أعمالًا في قطر، والعلامات التقنية التي نوردها ونركّبها ونتولى صيانتها.
 
 ## العملاء
 
-[PLACEHOLDER: client logos, each with written permission on file]
+من الجهات التي نفّذنا لها أعمالًا في قطر:
 
-## شركاء التقنية
+- Huawei Technologies
+- Bin Omran Trading and Telecommunications
+- Power International Holding
+- The Group
+- Q-Electronics
 
-[PLACEHOLDER: technology partner logos, shown only under each vendor's partner-programme rules]
+## العلامات التجارية التي نوردها ونركّبها
+
+نحن محايدون تجاه العلامات التجارية، ونوصي بما يناسب كل تصميم وميزانية. ومن أكثر العلامات التي نوردها ونركّبها:
+
+- **الكابلات الهيكلية وأنظمة التيار الخفيف:** Techlogiks وUltima وCommScope وPanduit وNorden وBelden
+- **كاميرات المراقبة والتحكم في الدخول:** Hikvision وTiandy وDahua وAxis وUNV وZKTeco وKeri
+- **مبدّلات الشبكة (Switches):** Huawei وPlanet وRuijie وUbiquiti وAruba
+- **أجهزة الحاسوب المحمول:** Dell وHP وLenovo وASUS
+- **الشاشات التفاعلية:** Yealink وSMART وClevertouch وHuawei

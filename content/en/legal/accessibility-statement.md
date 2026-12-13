@@ -12,7 +12,7 @@ primaryKeyword: "Fuerte accessibility statement"
 
 **Last updated:** [PLACEHOLDER: date]
 
-We want everyone to be able to use this website, including people with visual, hearing, motor or cognitive disabilities. This statement applies to the Arabic and English versions of [CONFIRM: website domain].
+We want everyone to be able to use this website, including people with visual, hearing, motor or cognitive disabilities. This statement applies to the Arabic and English versions of fuertetechnologies.com.
 
 ## Our standard
 
@@ -48,7 +48,7 @@ We test with automated tools (axe), keyboard-only navigation, screen readers (NV
 If you have trouble using any part of the site, or need information in another format, contact us. We'll do our best to help and aim to reply within [CONFIRM: e.g. 5] working days.
 
 - **Email:** contact@fuertetechnologies.com
-- **Phone:** +974 7125 8588
-- **WhatsApp:** +974 7125 8588
+- **Phone:** +974 3036 5599
+- **WhatsApp:** +974 3036 5599
 
 Please tell us the page address, the problem and the assistive technology you use, if any.

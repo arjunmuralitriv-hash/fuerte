@@ -12,7 +12,7 @@ primaryKeyword: "Fuerte terms of use"
 
 **Last updated:** [PLACEHOLDER: date]
 
-These terms apply to your use of this website, operated by [CONFIRM: legal name as on the CR], CR [CR NUMBER] ("Fuerte", "we", "us"). By using the site, you accept them. If you do not agree, please do not use the site.
+These terms apply to your use of this website, operated by Fuerte Technologies and Contracting Services, CR 194350 ("Fuerte", "we", "us"). By using the site, you accept them. If you do not agree, please do not use the site.
 
 ## 1. About the website
 
@@ -78,4 +78,4 @@ We may update these terms. The date at the top shows the latest version.
 
 ## 14. Contact
 
-contact@fuertetechnologies.com · +974 7125 8588 · 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha, Qatar. See also [legal information](/legal/legal-information).
+contact@fuertetechnologies.com · +974 3036 5599 · 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha, Qatar. See also [legal information](/legal/legal-information).

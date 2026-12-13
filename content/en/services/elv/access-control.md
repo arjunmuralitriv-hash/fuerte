@@ -53,6 +53,10 @@ Yes. Fingerprints and face templates are personal data under Qatar's [PDPPL](/in
 - [Healthcare](/industries/healthcare): pharmacy, records and clinical zones
 - [Residential](/industries/residential): compound gates, ANPR and visitor management
 
+## Brands we supply and install
+
+We are vendor-neutral and choose what fits your design and budget. For access control and CCTV, the brands we supply and install most often are Hikvision, Tiandy, Dahua, Axis, UNV, ZKTeco and Keri.
+
 ## Frequently asked questions
 
 ### Can access control record attendance?

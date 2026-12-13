@@ -33,7 +33,7 @@ Fuerte is an IT contractor delivering secure networks, data centers, ELV systems
 
 ## How do we support public tenders?
 
-We respond to RFPs with compliant technical proposals, specifications, BOQs and schedules. Our [vendor pack](/vendor-pack) gives procurement teams our registration documents in one download. [CONFIRM: government supplier registrations held, e.g. MoF/Monaqasat registration, ICV certificate.]
+We respond to RFPs with compliant technical proposals, specifications, BOQs and schedules. Our [vendor pack](/vendor-pack) gives procurement teams our registration documents in one download.
 
 ## Case studies
 

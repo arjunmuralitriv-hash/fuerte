@@ -5,6 +5,7 @@ import { animate } from "motion/mini";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 
+import { BrandMark } from "@/components/layout/brand-mark";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Link, usePathname } from "@/i18n/navigation";
 import { DURATION, EASE_ENTRANCE, prefersReducedMotion, seconds } from "@/lib/motion";
@@ -93,9 +94,7 @@ export function MobileNav({ nav }: { nav: Nav }) {
       >
         <div className="flex h-16 shrink-0 items-center justify-between ps-5 pe-3">
           <p id="mobile-nav-title" className="flex items-center gap-3 text-small font-semibold">
-            <span aria-hidden className="grid size-8 place-items-center rounded-md bg-primary text-small font-semibold text-primary-foreground">
-              ft
-            </span>
+            <BrandMark />
             {t("common.companyName")}
           </p>
           <Button variant="ghost" size="icon-xl" aria-label={t("nav.close")} onClick={close}>

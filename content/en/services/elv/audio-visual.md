@@ -47,6 +47,10 @@ We design rooms certified for the platform you use, most often Microsoft Teams R
 - [Healthcare](/industries/healthcare): training rooms and telemedicine
 - [Residential](/industries/residential): clubhouses and home cinemas
 
+## Brands we supply and install
+
+We are vendor-neutral and choose what fits your design and budget. For interactive panels, the brands we supply and install most often are Yealink, SMART, Clevertouch and Huawei.
+
 ## Frequently asked questions
 
 ### Can you fit out a room we already have?

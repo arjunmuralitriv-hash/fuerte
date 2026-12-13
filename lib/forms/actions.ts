@@ -138,7 +138,7 @@ export async function submitRfq(_prev: FormState, fd: FormData): Promise<FormSta
       consent: { text: tr.markup("consent", { privacy: (chunks) => chunks }), marketing: fd.get("marketing") === "on", at: new Date().toISOString() },
       autoReply: {
         subject: `${reply("successTitle", { name })} (${reference})`,
-        text: `${reply("successBody", { reference, email })}\n\n${reply("nextTitle")}:\n1. ${reply("next1")}\n2. ${reply("next2")}\n3. ${reply("next3")}\n\nFuerte Technologies & Contracting Services · +974 7125 8588`,
+        text: `${reply("successBody", { reference, email })}\n\n${reply("nextTitle")}:\n1. ${reply("next1")}\n2. ${reply("next2")}\n3. ${reply("next3")}\n\nFuerte Technologies & Contracting Services · +974 3036 5599`,
       },
       triage: { ...scoreRfq(fields, files.length), pillars: pillarsOf(locale, services) },
       source: parseSource(str(fd, "source")),
@@ -222,7 +222,7 @@ export async function submitCareers(_prev: FormState, fd: FormData): Promise<For
       fields,
       files,
       consent: { text: tc.markup("consent", privacy), marketing: false, at: new Date().toISOString() },
-      autoReply: { subject: `${tc("button")} (${reference})`, text: `${tc("success", { name: name.split(" ")[0] })}\n\nFuerte Technologies & Contracting Services · +974 7125 8588` },
+      autoReply: { subject: `${tc("button")} (${reference})`, text: `${tc("success", { name: name.split(" ")[0] })}\n\nFuerte Technologies & Contracting Services · +974 3036 5599` },
     });
   } catch (error) {
     console.error("[careers] delivery failed", reference, error);
@@ -272,7 +272,7 @@ export async function submitVendorPack(_prev: FormState, fd: FormData): Promise<
       files: docs,
       consent: { text: tv.markup("consent", privacy), marketing: fd.get("marketing") === "on", at: new Date().toISOString() },
       ...(docs.length
-        ? { autoReply: { subject: `${tv("emailSubject")} (${reference})`, text: `${tv("emailBody")}\n\n${docs.map((d) => `${d.name}\n${d.url}`).join("\n\n")}\n\nFuerte Technologies & Contracting Services · +974 7125 8588` } }
+        ? { autoReply: { subject: `${tv("emailSubject")} (${reference})`, text: `${tv("emailBody")}\n\n${docs.map((d) => `${d.name}\n${d.url}`).join("\n\n")}\n\nFuerte Technologies & Contracting Services · +974 3036 5599` } }
         : {}),
     });
   } catch (error) {

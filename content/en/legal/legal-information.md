@@ -16,27 +16,25 @@ This page provides the information required by Article 51 of Qatar's Electronic 
 
 | Field | Details |
 |---|---|
-| Legal name (English) | [CONFIRM: legal name exactly as on the CR] |
-| Legal name (Arabic) | [CONFIRM: Arabic trade name exactly as on the CR] |
+| Legal name (English) | Fuerte Technologies and Contracting Services |
+| Legal name (Arabic) | فورت تكنولجيس اند كونتراكتينغ سرفيسس |
 | Trading name | Fuerte Technologies & Contracting Services |
 | Legal form | [CONFIRM: e.g. W.L.L., sole proprietorship] |
-| Commercial registration number | [CR NUMBER] |
+| Commercial registration number | 194350 |
 | CR issuing authority | Ministry of Commerce and Industry, State of Qatar |
 | Registered activities | [CONFIRM: activities as listed on the CR] |
 | Registered address | 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha, Qatar [CONFIRM: matches CR] |
-| Telephone | +974 7125 8588 |
+| Telephone | +974 3036 5599 |
 | Email | contact@fuertetechnologies.com |
-| Website | [CONFIRM: fuertetechnologies.com] |
-| Trade licence / municipality licence | [CONFIRM: number] |
-| Establishment (computer) card | [CONFIRM: number, if to be shown] |
+| Website | fuertetechnologies.com |
+| Trade licence / municipality licence | 255370 |
+| Establishment (computer) card | 17254934 |
 
 ## Licences and supervising authorities
 
 | Authority | Licence or registration | Number |
 |---|---|---|
-| Ministry of Commerce and Industry | Commercial registration | [CR NUMBER] |
-| Ministry of Interior, Security Systems Department (SSD) | [CONFIRM: only if held] | [CONFIRM] |
-| Qatar Civil Defence Department | [CONFIRM: only if held] | [CONFIRM] |
+| Ministry of Commerce and Industry | Commercial registration | 194350 |
 | Other | [CONFIRM: any other licence relevant to the services offered] | [CONFIRM] |
 
 ## Commercial communications

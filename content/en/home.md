@@ -88,9 +88,7 @@ Annual maintenance contracts with clear response times, preventive visits and a 
 | 1 | [PLACEHOLDER: number of projects delivered] | Projects delivered in Qatar |
 | 2 | [PLACEHOLDER: number of devices or cable points installed] | Devices and points installed |
 | 3 | [PLACEHOLDER: number of certified engineers] | Certified engineers |
-| 4 | [PLACEHOLDER: year founded] | Serving Qatar since |
-
-**Certification strip:** [CONFIRM: list only certifications and licences Fuerte actually holds, e.g. ISO 9001, ISO 27001, ICV score, MoI SSD licence, QCDD registration. Show none until confirmed.]
+| 4 | 2023 | Serving Qatar since |
 
 **Client logo wall:** [PLACEHOLDER: client logos, each with written permission on file]
 
@@ -112,7 +110,7 @@ A free site survey gives you a clear scope, a realistic timeline and a quote you
 
 - **Primary CTA:** Book a free site survey
 - **Secondary CTA:** Request a quote
-- **Tertiary link:** WhatsApp an engineer: +974 7125 8588
+- **Tertiary link:** WhatsApp an engineer: +974 3036 5599
 
 ---
 
@@ -139,7 +137,7 @@ Need our CR, certificates and company profile for a tender? [Download the vendor
 
 ### Under attack right now?
 
-Call our incident response line: +974 7125 8588 [CONFIRM: dedicated 24/7 emergency number]. [Emergency cyber response](/emergency-cyber-response)
+Call our incident response line: +974 3036 5599 [CONFIRM: dedicated 24/7 emergency number]. [Emergency cyber response](/emergency-cyber-response)
 
 ---
 
@@ -153,8 +151,8 @@ Call our incident response line: +974 7125 8588 [CONFIRM: dedicated 24/7 emergen
 
 - **Company:** Fuerte Technologies & Contracting Services
 - **Based in:** 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha, Qatar
-- **Phone:** +974 7125 8588
+- **Phone:** +974 3036 5599
 - **Email:** contact@fuertetechnologies.com
 - **Services:** Technology services, data center, ELV systems, cyber security, resource augmentation, AMC and support
-- **Founded:** [PLACEHOLDER: year founded]
-- **Commercial registration:** [CR NUMBER]
+- **Founded:** 2023
+- **Commercial registration:** 194350

@@ -34,7 +34,7 @@ The page templates read these files by position and key, so the Arabic must line
 - **Code spans** (`` `tabular-nums` ``, `` `/.well-known/security.txt` ``) stay as they are.
 - **Template variables** in curly braces (`{first name}`, `{reference}`, `{email}`, `{count}`, `{n}`, `{step name}`, `{service or 'a project'}`) are filled in by the app. Copy them exactly, in English; reword the Arabic around them so the sentence still reads correctly whatever value is inserted (e.g. «يرجى تصحيح الحقول التالية قبل الإرسال: {count}.» avoids number agreement).
 - **HTML attributes in dev notes** (`autocomplete="name"`, `type="tel"`) stay as written.
-- **External links** (`https://wa.me/97471258588`) keep the same URL.
+- **External links** (`https://wa.me/97430365599`) keep the same URL.
 
 ## Placeholder tokens: copy verbatim
 
@@ -47,7 +47,7 @@ The page templates read these files by position and key, so the Arabic must line
 - **Sentences:** prefer verbal sentences (فعل + فاعل) and active voice. Break long English noun stacks into a clear construct (إضافة) or a relative clause instead of a chain of four nouns.
 - **Spelling:** full hamzas (إنشاء، أنظمة، مسؤول), tā' marbūṭa (شبكة), alif maqṣūra (على، إلى). Use tanwīn al-fatḥ on the alif where it is written (شريكًا، دائمًا). Add shadda only where it prevents a misreading (مُدار، حمّل). No tatweel (ـ) and no decorative diacritics.
 - **Headings:** short and nominal or imperative, no full stop at the end of an H1. English question H2s stay questions in Arabic and end with «؟».
-- **Brand:** first mention «فورت تكنولوجيس اند كونتراكتينغ سرفيسس», then «فورت» (both as in `messages/ar.json`). Never "فويرتي" or a translated name. The legal Arabic trade name is a `[CONFIRM]` until it is checked against the CR.
+- **Brand:** first mention «فورت تكنولجيس اند كونتراكتينغ سرفيسس», then «فورت» (both as in `messages/ar.json`). Never "فويرتي" or a translated name. The spelling «تكنولجيس» (no و) follows the client's logo artwork, which carries CR 194350 (December 2026); confirm it against the CR certificate itself when a copy arrives.
 - **Tagline:** «تقنية. مقاولات. تشغيل دون انقطاع.»
 
 ## Latin script that stays Latin
@@ -71,7 +71,7 @@ Qatari engineers, consultants and procurement teams read these in Latin and sear
 - **Times and days:** 24-hour «8:00 إلى 17:00»; «من الأحد إلى الخميس»; «على مدار الساعة طوال أيام الأسبوع» for 24/7 in prose, and «24/7» in labels and stats.
 - **Durations:** use the correct number agreement: «ساعتان»، «3 ساعات»، «11 ساعة»، «يوم عمل واحد»، «يوما عمل». With a digit, the counted noun follows the Arabic rules for that number (3–10 plural, 11+ singular accusative).
 - **Money:** «5,000 ريال قطري»; in tables and labels «QAR 5,000» is acceptable.
-- **Phone numbers stay LTR.** Write the international format «+974 7125 8588» with spaces exactly as in English, and wrap every phone number in Unicode directional isolates: U+2066 (LEFT-TO-RIGHT ISOLATE) before and U+2069 (POP DIRECTIONAL ISOLATE) after. Without them the bidi algorithm reverses the digit groups in an RTL paragraph («8588 7125 974+»). The isolates are invisible and survive Markdown, front-matter and JSON; strip them before building a `tel:` or `wa.me` link. Email addresses and URLs are all strong Latin characters and render correctly without isolates. The parity check script flags any unwrapped `+974` number.
+- **Phone numbers stay LTR.** Write the international format «+974 3036 5599» with spaces exactly as in English, and wrap every phone number in Unicode directional isolates: U+2066 (LEFT-TO-RIGHT ISOLATE) before and U+2069 (POP DIRECTIONAL ISOLATE) after. Without them the bidi algorithm reverses the digit groups in an RTL paragraph («5599 3036 974+»). The isolates are invisible and survive Markdown, front-matter and JSON; strip them before building a `tel:` or `wa.me` link. Email addresses and URLs are all strong Latin characters and render correctly without isolates. The parity check script flags any unwrapped `+974` number.
 - **Measurements:** digit, space, Latin unit: «100 m», «10 Gbps», «500 MHz». In prose you may write «100 متر».
 
 ## Punctuation and quotation marks

@@ -38,6 +38,12 @@ Many ELV systems in Qatar need approval before handover. CCTV is regulated by th
 
 Read our guide: [How to get MoI SSD approval for CCTV in Qatar](/insights/moi-ssd-cctv-approval-qatar).
 
+## Brands we supply and install
+
+We are vendor-neutral and choose what fits your design and budget. For structured cabling and ELV, the brands we supply and install most often are Techlogiks, Ultima, CommScope, Panduit, Norden and Belden.
+
+We are vendor-neutral and choose what fits your design and budget. For access control and CCTV, the brands we supply and install most often are Hikvision, Tiandy, Dahua, Axis, UNV, ZKTeco and Keri.
+
 ## Frequently asked questions
 
 ### What does ELV stand for?

@@ -12,14 +12,14 @@ primaryKeyword: "Fuerte privacy notice"
 
 **Last updated:** [PLACEHOLDER: date]
 
-This notice explains how [CONFIRM: legal name as on the CR] ("Fuerte", "we", "us") collects, uses, shares and protects personal data when you use our website, contact us or work with us. We follow Qatar's Personal Data Privacy Protection Law (Law No. 13 of 2016, "PDPPL").
+This notice explains how Fuerte Technologies and Contracting Services ("Fuerte", "we", "us") collects, uses, shares and protects personal data when you use our website, contact us or work with us. We follow Qatar's Personal Data Privacy Protection Law (Law No. 13 of 2016, "PDPPL").
 
 ## 1. Who we are
 
-- **Controller:** [CONFIRM: legal name as on the CR]
-- **Commercial registration:** [CR NUMBER]
+- **Controller:** Fuerte Technologies and Contracting Services
+- **Commercial registration:** 194350
 - **Address:** 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha, Qatar
-- **Phone:** +974 7125 8588
+- **Phone:** +974 3036 5599
 - **Privacy contact:** contact@fuertetechnologies.com [CONFIRM: dedicated privacy email, e.g. privacy@ the confirmed domain]
 
 ## 2. What personal data we collect
@@ -124,4 +124,4 @@ We will update this notice when our practices change and show the date at the to
 
 ## 12. Contact us
 
-contact@fuertetechnologies.com · +974 7125 8588 · 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha, Qatar
+contact@fuertetechnologies.com · +974 3036 5599 · 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha, Qatar

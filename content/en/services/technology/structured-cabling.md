@@ -52,6 +52,10 @@ We plan routes to avoid disruption, work out of hours where needed, protect fini
 - [Healthcare](/industries/healthcare): cabling for clinical and nurse-call systems
 - [Residential](/industries/residential): fibre to every villa and apartment
 
+## Brands we supply and install
+
+We are vendor-neutral and choose what fits your design and budget. For structured cabling and ELV, the brands we supply and install most often are Techlogiks, Ultima, CommScope, Panduit, Norden and Belden.
+
 ## Frequently asked questions
 
 ### Is Cat6A worth the extra cost?

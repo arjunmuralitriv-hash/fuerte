@@ -1,7 +1,7 @@
 ---
 title: "Contact Fuerte: book a site survey or request a quote"
 metaTitle: "Contact Fuerte | Book a Site Survey or Request a Quote"
-metaDescription: "Book a free site survey or request a quote for IT, ELV, data center or cyber security work in Qatar. Call +974 7125 8588 or WhatsApp us."
+metaDescription: "Book a free site survey or request a quote for IT, ELV, data center or cyber security work in Qatar. Call +974 3036 5599 or WhatsApp us."
 slug: "/contact"
 primaryKeyword: "contact Fuerte"
 secondaryKeywords: ["request a quote ELV Qatar", "site survey Doha", "IT contractor contact Qatar"]
@@ -11,15 +11,15 @@ secondaryKeywords: ["request a quote ELV Qatar", "site survey Doha", "IT contrac
 
 Book a free site survey or request a quote. It takes about 2 minutes. An engineer will get back to you within [CONFIRM: response target, e.g. 1 working day].
 
-**Prefer to talk?** Call +974 7125 8588 · [WhatsApp an engineer](https://wa.me/97471258588) · Email contact@fuertetechnologies.com
+**Prefer to talk?** Call +974 3036 5599 · [WhatsApp an engineer](https://wa.me/97430365599) · Email contact@fuertetechnologies.com
 
 ---
 
 ## Contact details (side panel)
 
 - **Office:** 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha, Qatar
-- **Phone:** +974 7125 8588
-- **WhatsApp:** +974 7125 8588
+- **Phone:** +974 3036 5599
+- **WhatsApp:** +974 3036 5599
 - **Email:** contact@fuertetechnologies.com
 - **Office hours:** [CONFIRM: e.g. Sunday to Thursday, 8:00 to 17:00]
 - **Map:** [PLACEHOLDER: map pin; load the map only after consent, or use a static image]
@@ -181,7 +181,7 @@ Consent (unticked by default):
 ### Submission failed
 
 **Heading:** We couldn't send your request.
-**Body:** "Something went wrong on our side. Your answers are still here. Try again, or call +974 7125 8588 and quote what you entered."
+**Body:** "Something went wrong on our side. Your answers are still here. Try again, or call +974 3036 5599 and quote what you entered."
 **Button:** "Try again"
 
 ---
@@ -195,13 +195,13 @@ Hello {first name},
 
 Thank you for contacting Fuerte Technologies & Contracting Services. We've received your request for {services}.
 
-An engineer will contact you within [CONFIRM: response target]. If it's urgent, call +974 7125 8588 or WhatsApp us and quote {reference}.
+An engineer will contact you within [CONFIRM: response target]. If it's urgent, call +974 3036 5599 or WhatsApp us and quote {reference}.
 
 [PLACEHOLDER: link to a relevant case study for the selected service]
 
 Regards,
 The Fuerte team
-+974 7125 8588 · contact@fuertetechnologies.com
++974 3036 5599 · contact@fuertetechnologies.com
 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha, Qatar
 
 *You received this email because you submitted a request on our website. It is not a marketing email.*

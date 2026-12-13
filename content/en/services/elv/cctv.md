@@ -12,8 +12,6 @@ secondaryKeywords: ["CCTV company Doha", "MoI approved CCTV Qatar", "video surve
 
 Fuerte handles enterprise CCTV design, installation and maintenance in Qatar, from a single building to a multi-site estate. We deliver IP cameras, video management, ANPR, face recognition, people counting, video analytics and remote monitoring, brought together in an intelligent command and control center. Systems are designed to Ministry of Interior SSD requirements.
 
-[CONFIRM: if Fuerte holds an MoI SSD licence, replace the last sentence with "Fuerte is an MoI SSD-approved CCTV contractor, licence no. [number]" and link to the MoI list.]
-
 ## What's included
 
 - Site survey, risk review and camera coverage design with field-of-view drawings
@@ -74,7 +72,7 @@ Yes. We can replace them with IP cameras, or use encoders to keep some cameras w
 They can be if left on default settings. We change default passwords, update firmware, disable unused services and put cameras on a separate network segment.
 
 ### Which camera brands do you install?
-We are vendor-neutral and recommend brands that meet SSD requirements and your budget. [CONFIRM: vendor partnerships and any SSD-approved product list.]
+We are vendor-neutral and recommend brands that meet SSD requirements and your budget. The brands we install most often are Hikvision, Tiandy, Dahua, Axis, UNV, ZKTeco and Keri. [CONFIRM: any SSD-approved product list.]
 
 ### Do you maintain CCTV systems installed by others?
 Yes. We start with a takeover audit, then maintain the system under an AMC.

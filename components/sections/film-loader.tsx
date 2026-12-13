@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 
+import { BrandMark } from "@/components/layout/brand-mark";
 import { Loader } from "@/components/ui/loader";
 import { cn } from "@/lib/utils";
 
@@ -47,10 +48,8 @@ export function FilmLoader() {
         state === "on" ? "animate-out fade-out fill-mode-forwards delay-2500" : "opacity-0 transition-opacity",
       )}
     >
-      {/* The orb draws its dots only once scripts run; the mark (the header's placeholder logo) shows from the first paint. */}
-      <span aria-hidden className="grid size-12 place-items-center rounded-xl bg-primary text-body font-semibold text-primary-foreground">
-        ft
-      </span>
+      {/* The orb draws its dots only once scripts run; the logo mark shows from the first paint. */}
+      <BrandMark size={48} />
       <Loader state="working" variant="gyro" size={48} />
     </div>
   );

@@ -37,7 +37,7 @@ A server room is a system. Power, cooling, cabling, fire suppression and IT all 
 In most cases, yes. We phase the work, use temporary power and cooling where needed and schedule cut-overs out of hours, with a tested rollback plan.
 
 ### Do you design to a tier standard?
-We design to the availability level you need and can align to recognised frameworks such as Uptime Institute tiers or TIA-942. [CONFIRM: any formal data center design certifications held by Fuerte staff.]
+We design to the availability level you need and can align to recognised frameworks such as Uptime Institute tiers or TIA-942.
 
 ### What is a modular data center?
 A pre-engineered unit (rack, row or container) that includes racks, cooling, power and monitoring. It is faster to deploy than a traditional build and easy to expand.
