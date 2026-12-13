@@ -16,27 +16,25 @@ primaryKeyword: "السجل التجاري فورت"
 
 | الحقل | التفاصيل |
 |---|---|
-| الاسم القانوني (بالإنجليزية) | [CONFIRM: legal name exactly as on the CR] |
-| الاسم القانوني (بالعربية) | [CONFIRM: Arabic trade name exactly as on the CR] |
-| الاسم التجاري | Fuerte Technologies & Contracting Services (فورت تكنولوجيس اند كونتراكتينغ سرفيسس) |
+| الاسم القانوني (بالإنجليزية) | Fuerte Technologies and Contracting Services |
+| الاسم القانوني (بالعربية) | فورت تكنولجيس اند كونتراكتينغ سرفيسس |
+| الاسم التجاري | Fuerte Technologies & Contracting Services (فورت تكنولجيس اند كونتراكتينغ سرفيسس) |
 | الشكل القانوني | [CONFIRM: e.g. W.L.L., sole proprietorship] |
-| رقم السجل التجاري | [CR NUMBER] |
+| رقم السجل التجاري | 194350 |
 | الجهة المصدرة للسجل التجاري | وزارة التجارة والصناعة، دولة قطر |
 | الأنشطة المسجلة | [CONFIRM: activities as listed on the CR] |
 | العنوان المسجل | الطابق الثاني، مبنى الكاظم، أم غويلينة، ص.ب. 9044، الدوحة، قطر [CONFIRM: matches CR] |
-| الهاتف | ⁦+974 7125 8588⁩ |
+| الهاتف | ⁦+974 3036 5599⁩ |
 | البريد الإلكتروني | ⁦contact@fuertetechnologies.com⁩ |
-| الموقع الإلكتروني | [CONFIRM: fuertetechnologies.com] |
-| الرخصة التجارية / رخصة البلدية | [CONFIRM: number] |
-| بطاقة المنشأة (البطاقة الحاسوبية) | [CONFIRM: number, if to be shown] |
+| الموقع الإلكتروني | fuertetechnologies.com |
+| الرخصة التجارية / رخصة البلدية | 255370 |
+| بطاقة المنشأة (البطاقة الحاسوبية) | 17254934 |
 
 ## التراخيص والجهات المشرفة
 
 | الجهة | الترخيص أو التسجيل | الرقم |
 |---|---|---|
-| وزارة التجارة والصناعة | السجل التجاري | [CR NUMBER] |
-| وزارة الداخلية، إدارة نظم الأمن (SSD) | [CONFIRM: only if held] | [CONFIRM] |
-| الإدارة العامة للدفاع المدني | [CONFIRM: only if held] | [CONFIRM] |
+| وزارة التجارة والصناعة | السجل التجاري | 194350 |
 | أخرى | [CONFIRM: any other licence relevant to the services offered] | [CONFIRM] |
 
 ## الرسائل التجارية

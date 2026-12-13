@@ -49,7 +49,7 @@ Yes, for most sites. We stage and pre-configure equipment off site, migrate one 
 ## Frequently asked questions
 
 ### Which network vendors do you work with?
-We are vendor-neutral and choose equipment to fit your needs and budget. [CONFIRM: vendor partnerships and partner levels.]
+We are vendor-neutral and choose equipment to fit your needs and budget. The switching we supply and install most often is Huawei, Planet, Ruijie, Ubiquiti and Aruba.
 
 ### Do you configure firewalls as well as switches?
 Yes. We design firewall policies, VPNs and internet edge security, and review them with our [cyber security](/services/cyber-security) team.

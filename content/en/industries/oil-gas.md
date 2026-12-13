@@ -43,14 +43,8 @@ OT systems control physical processes, so security must never disrupt them. We s
 
 ## Frequently asked questions
 
-### Do your staff have the required site safety training?
-[CONFIRM: HSE training and certifications held, e.g. H2S, working at height, first aid, operator-specific inductions.]
-
 ### Can you deploy to remote locations?
 Yes. We plan logistics, spares and travel for remote sites. [CONFIRM: remote-site coverage.]
-
-### Are you registered with Qatar's major operators?
-[CONFIRM: vendor registrations with operators. Do not list any until confirmed.]
 
 ## Plan a safe, secure site
 

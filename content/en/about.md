@@ -17,9 +17,9 @@ Most clients come to us because they are tired of managing five contractors for 
 
 We are engineers, project managers and security specialists working from our office in Umm Ghuwailina, Doha. We combine technology services with contracting delivery. That means we can advise on the right design and then build it on site, with our own teams, to a standard we are willing to support for years.
 
-- **Founded:** [PLACEHOLDER: year founded]
+- **Founded:** 2023
 - **Team size:** [PLACEHOLDER: number of employees and certified engineers]
-- **Commercial registration:** [CR NUMBER]
+- **Commercial registration:** 194350
 - **Leadership:** [PLACEHOLDER: names, titles and short bios of the leadership team, with photos]
 
 ## Our vision
@@ -63,13 +63,15 @@ Safe sites are well-run sites. Every project follows a written HSE plan.
 - Tidy sites, correct waste disposal and recycling of packaging and cable offcuts
 - Incident reporting and lessons learned shared across the team
 
-[CONFIRM: HSE certifications held, e.g. ISO 45001 or ISO 14001. Do not display any until confirmed.]
+## Brands we supply and install
 
-## Certifications and partnerships
+We are vendor-neutral: we recommend what fits each design and budget. The brands we supply and install most often:
 
-[CONFIRM: list each certification, licence and registration actually held, with number and expiry date. Candidates: ISO 9001, ISO 27001, ISO 45001, ICV certificate and score, MoI SSD licence, QCDD registration, Ministry of Commerce and Industry registration.]
-
-[PLACEHOLDER: technology partner logos, shown only under each vendor's partner-programme rules]
+- **Structured cabling and ELV:** Techlogiks, Ultima, CommScope, Panduit, Norden and Belden
+- **CCTV and access control:** Hikvision, Tiandy, Dahua, Axis, UNV, ZKTeco and Keri
+- **Network switching:** Huawei, Planet, Ruijie, Ubiquiti and Aruba
+- **Laptops:** Dell, HP, Lenovo and ASUS
+- **Interactive panels:** Yealink, SMART, Clevertouch and Huawei
 
 ## Work with us
 
@@ -77,4 +79,4 @@ Safe sites are well-run sites. Every project follows a written HSE plan.
 - [Download our vendor pack](/vendor-pack)
 - [Join our team](/careers)
 
-**Call:** +974 7125 8588 · **Email:** contact@fuertetechnologies.com · **Visit:** 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha, Qatar
+**Call:** +974 3036 5599 · **Email:** contact@fuertetechnologies.com · **Visit:** 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha, Qatar

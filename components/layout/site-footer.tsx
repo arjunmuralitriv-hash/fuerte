@@ -3,6 +3,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 
 import { Placeholder } from "@/components/content/markdown";
 import { CookieSettingsButton } from "@/components/consent/cookie-settings-button";
+import { BrandMark } from "@/components/layout/brand-mark";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { getNav } from "@/lib/nav";
@@ -15,7 +16,8 @@ const link = "inline-flex min-h-11 items-center text-small text-foreground/80 ho
 
 export async function SiteFooter() {
   const t = await getTranslations();
-  const nav = await getNav((await getLocale()) as Locale);
+  const locale = (await getLocale()) as Locale;
+  const nav = await getNav(locale);
 
   const company = [
     { href: "/about", label: t("nav.about") },
@@ -23,6 +25,7 @@ export async function SiteFooter() {
     { href: "/amc-plans", label: t("nav.amcPlans") },
     { href: "/insights", label: t("nav.insights") },
     { href: "/vendor-pack", label: t("footer.vendorPack") },
+    { href: "/clients-partners", label: t("footer.clients") },
     { href: "/careers", label: t("footer.careers") },
     { href: "/glossary", label: t("footer.glossary") },
     { href: "/contact", label: t("nav.contact") },
@@ -33,9 +36,7 @@ export async function SiteFooter() {
       <div className="container-page grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-8">
         <div className="max-w-sm">
           <Link href="/" className="inline-flex min-h-11 items-center gap-3 rounded-lg">
-            <span aria-hidden className="grid size-8 place-items-center rounded-md bg-primary text-small font-semibold text-primary-foreground">
-              ft
-            </span>
+            <BrandMark />
             <span className="text-small font-semibold">{t("common.companyName")}</span>
           </Link>
           <p className="mt-4 text-small text-muted-foreground">{t("footer.tagline")}</p>
@@ -111,14 +112,22 @@ export async function SiteFooter() {
           <h2 className={heading}>
             <Link href="/legal/legal-information" className="hover:text-foreground">{t("footer.legalInfo")}</Link>
           </h2>
-          <dl className="mt-4 grid gap-x-8 gap-y-3 text-small sm:grid-cols-2 lg:grid-cols-4">
+          <dl className="mt-4 grid gap-x-8 gap-y-3 text-small sm:grid-cols-2 lg:grid-cols-3">
             <div>
               <dt className="text-muted-foreground">{t("footer.legalName")}</dt>
-              <dd className="mt-1">{SITE.legalName ?? <Placeholder>CONFIRM legal name as on CR</Placeholder>}</dd>
+              <dd className="mt-1">{SITE.legalName ? (locale === "ar" ? t("common.companyName") : SITE.legalName) : <Placeholder>CONFIRM legal name as on CR</Placeholder>}</dd>
             </div>
             <div>
               <dt className="text-muted-foreground">{t("footer.cr")}</dt>
               <dd className="mt-1 tabular-nums">{SITE.crNumber ?? <Placeholder>CR NUMBER</Placeholder>}</dd>
+            </div>
+            <div>
+              <dt className="text-muted-foreground">{t("footer.tradeLicence")}</dt>
+              <dd className="mt-1 tabular-nums">{SITE.tradeLicence}</dd>
+            </div>
+            <div>
+              <dt className="text-muted-foreground">{t("footer.establishmentCard")}</dt>
+              <dd className="mt-1 tabular-nums">{SITE.establishmentCard}</dd>
             </div>
             <div>
               <dt className="text-muted-foreground">{t("footer.authority")}</dt>
@@ -132,7 +141,7 @@ export async function SiteFooter() {
             </div>
           </dl>
           <p className="mt-8 text-small text-muted-foreground">
-            © {new Date().getFullYear()} {SITE.legalName ?? t("common.companyName")}. {t("footer.rights")}
+            © {new Date().getFullYear()} {SITE.legalName && locale !== "ar" ? SITE.legalName : t("common.companyName")}. {t("footer.rights")}
           </p>
         </div>
       </div>

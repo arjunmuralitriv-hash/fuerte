@@ -21,7 +21,7 @@ English copy for every page in the approved site map (plan sections 1, 5, 6, 7 a
 - No certification, licence or approval is claimed as held. ISO, ICV, MoI SSD, QCDD and vendor partnerships are all behind `[CONFIRM]`. CCTV copy says "designed to MoI SSD requirements" until a licence is confirmed.
 - No invented client names, statistics or testimonials. All proof uses `[PLACEHOLDER]`.
 - Brochure fixes: "contracting" replaces "contractual", "As a startup" is removed, and the website domain `fuertetechnologies.com` is used (pending confirmation). Chicago imagery is replaced by Doha and 3D renders in the design brief.
-- Contact details come from the brochure: +974 7125 8588; 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha. Email is contact@fuertetechnologies.com (the brochure's contact@ mailbox on the confirmed domain).
+- Contact details come from the brochure: +974 3036 5599; 2nd Floor, Al Kazim Building, Umm Ghuwailina, P.O. Box 9044, Doha. Email is contact@fuertetechnologies.com (the brochure's contact@ mailbox on the confirmed domain).
 - Every legal page is marked "DRAFT: requires Qatari counsel review".
 
 ## Checks run

@@ -23,16 +23,11 @@ secondaryKeywords: ["التأهيل المسبق لمقاول تقنية معل�
 | البطاقة الضريبية | [CONFIRM] |
 | ملف الشركة (PDF) | [PLACEHOLDER: new company profile PDF] |
 | بيان القدرات (صفحتان) | [PLACEHOLDER: capability statement PDF] |
-| شهادات ISO | [CONFIRM: only if held, e.g. ISO 9001, ISO 27001, ISO 45001, ISO 14001] |
-| شهادة القيمة المحلية المضافة (ICV) | [CONFIRM: only if held, with score and expiry] |
-| ترخيص إدارة نظم الأمن بوزارة الداخلية (MoI SSD) | [CONFIRM: only if held, with licence number] |
-| التسجيل لدى الدفاع المدني (QCDD) | [CONFIRM: only if held] |
-| شهادات التأمين | [CONFIRM: public liability, professional indemnity, workers' compensation] |
 | خطاب مرجعي من البنك | [CONFIRM: whether to include] |
 | سياسة الصحة والسلامة والبيئة | [PLACEHOLDER: HSE policy PDF] |
 | سياسة الجودة | [PLACEHOLDER: quality policy PDF] |
 | ملخص سياسة أمن المعلومات | [PLACEHOLDER] |
-| قائمة المراجع | [PLACEHOLDER: clients who have agreed to be named] |
+| قائمة المراجع | Huawei Technologies, Bin Omran Trading and Telecommunications, Power International Holding, The Group, Q-Electronics |
 
 ## اطلب الملف
 
@@ -51,7 +46,7 @@ secondaryKeywords: ["التأهيل المسبق لمقاول تقنية معل�
 - الموافقة التسويقية (اختيارية، غير محددة مسبقًا): «أرسلوا إليّ من حين لآخر تحديثات عن خدمات فورت. يمكنني إلغاء الاشتراك في أي وقت.»
 - **الزر:** أرسلوا إليّ ملف المورّد بالبريد الإلكتروني
 
-**رسالة النجاح:** «تفقّد بريدك الوارد. أرسلنا ملف المورّد إلى {email}. يبقى الرابط صالحًا لمدة 7 أيام. [CONFIRM: link expiry] لم تجده؟ تحقق من مجلد الرسائل غير المرغوب فيها أو اتصل على ⁦+974 7125 8588⁩.»
+**رسالة النجاح:** «تفقّد بريدك الوارد. أرسلنا ملف المورّد إلى {email}. يبقى الرابط صالحًا لمدة 7 أيام. [CONFIRM: link expiry] لم تجده؟ تحقق من مجلد الرسائل غير المرغوب فيها أو اتصل على ⁦+974 3036 5599⁩.»
 
 **رسالة الخطأ (تعذّر الإرسال):** «تعذّر علينا إرسال الملف الآن. يرجى المحاولة مرة أخرى، أو مراسلتنا على ⁦contact@fuertetechnologies.com⁩ وسنرسله إليك مباشرة.»
 
@@ -61,12 +56,14 @@ secondaryKeywords: ["التأهيل المسبق لمقاول تقنية معل�
 
 ## معلومات سريعة لنماذج تسجيل الموردين
 
-- **الاسم القانوني:** [CONFIRM: legal name exactly as on the CR]
-- **الاسم التجاري بالعربية:** [CONFIRM: Arabic trade name as on the CR]
-- **رقم السجل التجاري:** [CR NUMBER]
+- **الاسم القانوني:** Fuerte Technologies and Contracting Services
+- **الاسم التجاري بالعربية:** فورت تكنولجيس اند كونتراكتينغ سرفيسس
+- **رقم السجل التجاري:** 194350
+- **الرخصة التجارية:** 255370
+- **بطاقة المنشأة:** 17254934
 - **العنوان:** الطابق الثاني، مبنى الكاظم، أم غويلينة، ص.ب. 9044، الدوحة، قطر
-- **الهاتف:** ⁦+974 7125 8588⁩
+- **الهاتف:** ⁦+974 3036 5599⁩
 - **البريد الإلكتروني:** ⁦contact@fuertetechnologies.com⁩
-- **الموقع الإلكتروني:** [CONFIRM: fuertetechnologies.com]
-- **سنة التأسيس:** [PLACEHOLDER: year founded]
+- **الموقع الإلكتروني:** fuertetechnologies.com
+- **سنة التأسيس:** 2023
 - **الأنشطة:** خدمات التقنية، ومراكز البيانات، وأنظمة التيار الخفيف، والأمن السيبراني، وتوفير الكوادر التقنية، وعقود الصيانة

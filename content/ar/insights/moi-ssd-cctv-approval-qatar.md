@@ -43,8 +43,6 @@ secondaryKeywords: ["كاميرات مراقبة معتمدة من وزارة ا
 
 لا يحق تركيب أنظمة كاميرات المراقبة الخاضعة للتنظيم إلا للشركات المرخصة من إدارة نظم الأمن. اطلبوا من أي مقاول رقم ترخيصه من الإدارة وتحققوا من سريانه. [CONFIRM: whether MoI publishes a list of licensed companies, and its link.]
 
-[CONFIRM: if Fuerte holds an SSD licence, add: "Fuerte is an SSD-licensed contractor, licence no. [number]." If not, remove this line and do not imply it.]
-
 ## الخطوة 2: معاينة الموقع والاتفاق على المتطلبات
 
 يعاين المقاول المنشأة ويحدد:

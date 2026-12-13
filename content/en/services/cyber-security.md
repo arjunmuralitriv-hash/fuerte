@@ -20,7 +20,7 @@ Fuerte is a cyber security company that helps Qatari organisations find weakness
 | Security awareness training | Staff training and phishing simulations | [Training](/services/security-awareness-training) |
 | Governance, risk and compliance | PDPPL, NCSA/NIA alignment, policies, risk registers | [GRC](/services/grc) |
 
-**Under attack right now?** Go to [Emergency cyber response](/emergency-cyber-response) or call +974 7125 8588 [CONFIRM: dedicated 24/7 emergency number].
+**Under attack right now?** Go to [Emergency cyber response](/emergency-cyber-response) or call +974 3036 5599 [CONFIRM: dedicated 24/7 emergency number].
 
 ## Why work with a security team that also builds infrastructure?
 
@@ -41,9 +41,6 @@ Most security firms only advise. We also build networks, data centers and ELV sy
 
 ### Which regulations apply to cyber security in Qatar?
 Common ones include the Personal Data Privacy Protection Law (Law 13 of 2016, PDPPL), the National Information Assurance standard from the National Cyber Security Agency (NCSA), and sector rules such as Qatar Central Bank requirements for banks. Your obligations depend on your sector.
-
-### Are your testers certified?
-[CONFIRM: staff certifications held, e.g. OSCP, CEH, CISSP, CISM, ISO 27001 Lead Auditor. Show only verified certifications.]
 
 ### Will testing disrupt our systems?
 We agree testing windows and rules of engagement in writing first. High-risk tests run out of hours or against a test environment.

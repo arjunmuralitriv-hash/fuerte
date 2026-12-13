@@ -60,9 +60,6 @@ An executive summary for leadership, a technical report for your IT team, and a 
 ### Can you help us fix the issues?
 Yes. Because we also build and support infrastructure, our engineers can remediate findings for you.
 
-### Are your testers certified?
-[CONFIRM: tester certifications held, e.g. OSCP, CEH, CREST.]
-
 ### Will you keep our findings confidential?
 Yes. We sign an NDA before scoping and handle all findings and evidence under strict access control. [CONFIRM: data retention period for test evidence.]
 

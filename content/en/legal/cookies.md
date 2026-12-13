@@ -12,7 +12,7 @@ primaryKeyword: "Fuerte cookie notice"
 
 **Last updated:** [PLACEHOLDER: date]
 
-This notice explains how [CONFIRM: legal name as on the CR] uses cookies and similar technologies on this website. Read it with our [privacy notice](/legal/privacy).
+This notice explains how Fuerte Technologies and Contracting Services uses cookies and similar technologies on this website. Read it with our [privacy notice](/legal/privacy).
 
 ## What are cookies?
 
@@ -65,4 +65,4 @@ Maps and videos from third parties (such as Google Maps or YouTube) can set thei
 
 ## Contact
 
-Questions? Email contact@fuertetechnologies.com or call +974 7125 8588.
+Questions? Email contact@fuertetechnologies.com or call +974 3036 5599.

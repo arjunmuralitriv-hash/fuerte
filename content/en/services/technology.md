@@ -43,7 +43,7 @@ Fuerte's technology services cover network design and operations, structured cab
 Both. We supply, install, configure and support. We can also install equipment you have already bought, after we check it suits the design.
 
 ### Which brands do you work with?
-We are vendor-neutral and recommend what fits your requirements and budget. [CONFIRM: list vendor partnerships and partner levels Fuerte holds.]
+We are vendor-neutral and recommend what fits your requirements and budget. The brands we supply and install most often include Huawei, Planet, Ruijie, Ubiquiti and Aruba for networking, and Dell, HP, Lenovo and ASUS for laptops.
 
 ### Can you take over a network another company installed?
 Yes. We start with an audit, document what is there, fix the urgent issues and then support it under an AMC.

@@ -1,22 +1,33 @@
 ---
-title: "Clients and technology partners"
-metaTitle: "Clients and Technology Partners | Fuerte Technologies"
-metaDescription: "Organisations in Qatar that work with Fuerte, and the technology vendors whose systems we design, install and maintain."
+title: "Our clients and the brands we install"
+metaTitle: "Clients and Brands We Install | Fuerte Technologies"
+metaDescription: "Organisations in Qatar that Fuerte has delivered for, and the technology brands we supply, install and maintain."
 slug: "/clients-partners"
-primaryKeyword: "Fuerte clients and partners"
-unlisted: true
+primaryKeyword: "Fuerte clients"
 ---
 
-<!-- Unlisted (noindex, out of the sitemap and llms.txt) until client logos with written permission and partner logos are supplied: remove `unlisted: true` then, and add the page to the navigation. Show only partner levels Fuerte actually holds. -->
+<!-- Client names shown with written permission (client checklist, 14 Dec 2026); add their logos when supplied. Brands are listed as brands we supply and install, never as partners: Fuerte holds no partner status. -->
 
-# Clients and technology partners
+# Clients and brands
 
-The organisations we work with in Qatar, and the technology vendors whose systems we design, install and maintain.
+The organisations we have delivered for in Qatar, and the technology brands we supply, install and maintain.
 
 ## Clients
 
-[PLACEHOLDER: client logos, each with written permission on file]
+Organisations we have delivered for in Qatar include:
 
-## Technology partners
+- Huawei Technologies
+- Bin Omran Trading and Telecommunications
+- Power International Holding
+- The Group
+- Q-Electronics
 
-[PLACEHOLDER: technology partner logos, shown only under each vendor's partner-programme rules]
+## Brands we supply and install
+
+We are vendor-neutral: we recommend what fits each design and budget. The brands we supply and install most often:
+
+- **Structured cabling and ELV:** Techlogiks, Ultima, CommScope, Panduit, Norden and Belden
+- **CCTV and access control:** Hikvision, Tiandy, Dahua, Axis, UNV, ZKTeco and Keri
+- **Network switching:** Huawei, Planet, Ruijie, Ubiquiti and Aruba
+- **Laptops:** Dell, HP, Lenovo and ASUS
+- **Interactive panels:** Yealink, SMART, Clevertouch and Huawei

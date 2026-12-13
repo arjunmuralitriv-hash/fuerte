@@ -43,14 +43,8 @@ secondaryKeywords: ["أمن التقنيات التشغيلية OT في قطر",
 
 ## الأسئلة الشائعة
 
-### هل حصل موظفوكم على تدريب السلامة المطلوب في المواقع؟
-[CONFIRM: HSE training and certifications held, e.g. H2S, working at height, first aid, operator-specific inductions.]
-
 ### هل يمكنكم العمل في المواقع النائية؟
 نعم. نخطط الإمداد وقطع الغيار والتنقل للمواقع النائية. [CONFIRM: remote-site coverage.]
-
-### هل أنتم مسجلون لدى كبرى الشركات المشغلة في قطر؟
-[CONFIRM: vendor registrations with operators. Do not list any until confirmed.]
 
 ## خططوا لموقع آمن ومحمي
 

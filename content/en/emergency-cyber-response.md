@@ -9,9 +9,9 @@ secondaryKeywords: ["ransomware help Qatar", "hacked company Qatar", "data breac
 
 # Under attack? Call now.
 
-**+974 7125 8588** [CONFIRM: dedicated 24/7 incident response number and whether it is staffed 24/7]
+**+974 3036 5599** [CONFIRM: dedicated 24/7 incident response number and whether it is staffed 24/7]
 
-**WhatsApp:** [WhatsApp the response team](https://wa.me/97471258588) [CONFIRM: number]
+**WhatsApp:** [WhatsApp the response team](https://wa.me/97430365599) [CONFIRM: number]
 
 If you think you are under a cyber attack right now, call us. Tell us what you see. Our incident responders will guide you through containment, investigation and recovery.
 
@@ -69,4 +69,4 @@ Sometimes. It depends on your backups and the type of ransomware. We will tell y
 ### Should we call the police?
 For crimes such as fraud or extortion, you can report to the Ministry of Interior's cybercrime authorities. Your legal counsel can advise. [CONFIRM: correct reporting body name.]
 
-**Call +974 7125 8588 now.**
+**Call +974 3036 5599 now.**

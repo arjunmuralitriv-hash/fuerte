@@ -1,6 +1,7 @@
 import { ShieldAlert } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 
+import { BrandMark } from "@/components/layout/brand-mark";
 import { DesktopNav } from "@/components/layout/desktop-nav";
 import { LocaleSwitcher } from "@/components/layout/locale-switcher";
 import { MobileNav } from "@/components/layout/mobile-nav";
@@ -21,10 +22,7 @@ export async function SiteHeader() {
           row is wider than the page (96rem), so the "Under attack?" link fits on one line in both languages. */}
       <div className="container-page flex h-16 items-center justify-between gap-4 lg:grid lg:grid-cols-[1fr_auto_1fr] 2xl:max-w-(--breakpoint-2xl)">
         <Link href="/" className="flex min-h-11 shrink-0 items-center gap-3 rounded-lg">
-          {/* Placeholder mark until the client supplies the logo SVG. */}
-          <span aria-hidden className="grid size-8 place-items-center rounded-md bg-primary text-small font-semibold text-primary-foreground">
-            ft
-          </span>
+          <BrandMark />
           {/* Link text is the company name (WCAG 2.5.3); visually hidden where space is tight, never removed. */}
           <span className="sr-only text-small font-semibold sm:not-sr-only lg:sr-only xl:not-sr-only">{t("common.companyName")}</span>
         </Link>
